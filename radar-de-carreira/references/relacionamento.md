@@ -7,6 +7,14 @@ Achar a vaga é metade. A outra é alguém do outro lado saber que você existe 
 - **Empresas das melhores vagas:** a pessoa procura quem recruta lá e cola os perfis.
 - **Visitas ao perfil e mensagens recebidas** que a pessoa colar.
 
+## Situações que valem uma mensagem
+- **Candidatura enviada:** perguntar a quem recruta quem está conduzindo o processo.
+- **Conexão recente:** agradecer e puxar um assunto real, sem pedir nada de cara.
+- **Quem viu seu perfil** (parte depende do Premium): priorizar recrutadores e líderes da área; segundo toque só depois de alguns dias.
+- **Quem interagiu com seus posts:** citar a interação.
+- **Empresa-alvo:** a própria pessoa segue a página e vê quem da rede trabalha lá.
+- **Executive search:** cadastrar o perfil e conectar com consultores da área.
+
 ## Grupos, uma conversa para cada
 | Grupo | Como falar |
 |---|---|
