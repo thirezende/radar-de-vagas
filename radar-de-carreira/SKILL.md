@@ -29,7 +29,7 @@ Se não existir o perfil da pessoa, siga `references/primeiros-passos.md` antes 
 | "roda o radar", achar e pontuar vagas | `references/vagas.md` |
 | CV e carta para uma vaga | `references/candidatura.md` |
 | recrutadores, rede, mensagens, follow-up | `references/relacionamento.md` |
-| "por que ninguém me procura?", perfil do LinkedIn | `references/perfil-linkedin.md` |
+| escrever ou revisar o perfil do LinkedIn, "por que ninguém me procura?" | `references/perfil-linkedin.md` |
 
 ## Onde guardar
 
