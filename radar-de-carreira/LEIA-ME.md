@@ -33,10 +33,11 @@ Na primeira conversa, ela monta seu perfil a partir do CV: cargos que busca, loc
 - Escreve convite e mensagem para cada pessoa.
 - Acompanha o status e lembra do follow-up depois de 7 dias.
 
-## Revisa seu perfil e seu rumo
-- Confere o que faz recrutador te achar no LinkedIn.
-- Mostra os requisitos que mais se repetem nas vagas.
-- Numa rodada semanal, mede a oferta de vagas por cargo e a resposta às suas candidaturas.
+## Escreve seu perfil e revisa seu rumo
+- Indica em que cargos você mais se encaixa, com o que sustenta e o que falta em cada um.
+- Escreve título, Sobre, experiências e competências para você colar, com as boas práticas do LinkedIn e da sua profissão.
+- Usa o vocabulário das vagas que você quer, sem inventar nada.
+- Confere o que faz recrutador te achar e, com o tempo, mostra os requisitos que mais se repetem e a resposta às suas candidaturas.
 
 ## O que ela não faz
 Não se candidata, não envia mensagem, não automatiza o LinkedIn e não inventa experiência.
