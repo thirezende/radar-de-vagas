@@ -24,6 +24,7 @@ Na primeira conversa, ela monta seu perfil a partir do CV: cargos que busca, loc
 - Usa as palavras da vaga só onde são verdade.
 - Coloca primeiro o que mais importa, num formato que os sistemas de triagem (ATS) leem.
 - Escreve a carta no seu tom.
+- Gera o PDF da carta e do CV, quando a IA pode rodar código.
 - Ajuda com perguntas de formulário e roteiro de vídeo.
 
 ## Cuida dos contatos
