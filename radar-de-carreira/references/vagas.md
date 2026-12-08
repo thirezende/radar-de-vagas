@@ -43,6 +43,17 @@ Cada vaga traz uma linha "por que combina" e outra "atenção". A nota ordena a 
 - **A confirmar:** salário, regime, elegibilidade, idioma e fuso que o anúncio deixar em aberto.
 - **Prazo:** se houver data de inscrição, registre.
 
+## Como distribuir os pontos
+- **Senioridade:** o nível preferido leva 18 a 20; os vizinhos, 12 a 18.
+- **Local:** remoto ou híbrido na cidade da pessoa, 20; presencial na cidade, 15; com mudança aceita, 10 a 15.
+- **Frescor:** quanto mais recente, mais perto de 5; sem data, 2.
+- **Antiga sem leitura:** nota máxima de 65.
+
+## Fechar a rodada
+- Marcar os alertas já lidos com uma etiqueta própria, sem arquivar, para não ler duas vezes.
+- Registrar a data da rodada, as fontes usadas e o que falhou.
+- Não gerar CV nem carta em lote: só quando a pessoa pedir.
+
 ## Aprender com os descartes
 Ao descartar, a pessoa escolhe um motivo. Motivos repetidos viram ajuste de filtro, proposto a ela antes de aplicar.
 
