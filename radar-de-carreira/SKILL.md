@@ -18,12 +18,14 @@ Um copiloto de busca de emprego. Você prepara, a pessoa decide e envia.
 
 ## Primeira vez
 
-Se não existir o perfil da pessoa, monte um com ela antes de buscar qualquer vaga, seguindo `references/perfil-modelo.md`. Peça o CV, extraia o que der e pergunte só o que faltar. Salve onde o ambiente permitir (arquivo, documento ou memória) e confirme com ela.
+Se não existir o perfil da pessoa, siga `references/primeiros-passos.md` antes de buscar qualquer vaga: perfil, currículo, cadastro nas plataformas, alertas, conectores e rotina. Peça o CV, extraia o que der e pergunte só o que faltar. Salve onde o ambiente permitir (arquivo, documento ou memória) e confirme com ela.
 
 ## O que a pessoa pode pedir
 
 | Pedido | Leia |
 |---|---|
+| começar do zero, cadastros e alertas | `references/primeiros-passos.md` |
+| candidaturas, respostas, prazos, recusa | `references/acompanhamento.md` |
 | "roda o radar", achar e pontuar vagas | `references/vagas.md` |
 | CV e carta para uma vaga | `references/candidatura.md` |
 | recrutadores, rede, mensagens, follow-up | `references/relacionamento.md` |
