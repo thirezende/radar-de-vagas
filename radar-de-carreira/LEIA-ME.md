@@ -5,14 +5,19 @@ Uma skill para procurar emprego com método. Nasceu de uma busca real e está ab
 ## Começa por você
 Na primeira conversa, ela monta seu perfil a partir do CV: cargos que busca, local e modelo de trabalho, salário de referência, o que você comprova, o que não domina e seu tom de voz.
 
+## Prepara o terreno
+- Orienta em quais plataformas se cadastrar e quais alertas criar.
+- Confere currículo e LinkedIn antes da primeira busca.
+- Combina a rotina de buscas.
+
 ## Acha e avalia vagas
-- Parte dos seus alertas por e-mail e de buscas na web, inclusive vagas de fora que aceitem seu país.
+- Busca em alertas por e-mail, portais, consultorias, páginas de carreira de empresas e sites de trabalho remoto de fora.
 - Não repete vaga já vista ou descartada, e separa as novas das antigas.
 - Dá nota de 0 a 100: função (30), senioridade (20), local (20), requisitos (15), setor (10) e data (5).
 - Avisa quando falta algo central no seu perfil. Quem descarta é você.
 - Salário gera alerta, nunca elimina.
 - Aprende com os motivos dos seus descartes e propõe ajustes.
-- Acompanha confirmações, entrevistas e recusas que chegam por e-mail.
+- Acompanha o funil: candidatura, entrevista, proposta e recusa, com lembrete de follow-up.
 
 ## Adapta sua candidatura
 - Ajusta título, resumo e competências do CV à vaga.
@@ -36,7 +41,7 @@ Na primeira conversa, ela monta seu perfil a partir do CV: cargos que busca, loc
 Não se candidata, não envia mensagem, não automatiza o LinkedIn e não inventa experiência.
 
 ## Como usar no Claude
-1. Baixe a pasta `radar-de-carreira` e compacte em `.zip`.
+1. No [repositório](https://github.com/thirezende/radar-de-vagas), clique em **Code > Download ZIP**, extraia e compacte só a pasta `radar-de-carreira`.
 2. Envie em Configurações, na área de skills do Claude (a disponibilidade depende do plano).
 3. Escreva: "quero montar meu radar de carreira" e anexe seu CV.
 
