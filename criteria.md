@@ -5,7 +5,7 @@ Each job gets a score from 0 to 100. The score does not decide for me: it orders
 | Criterion | Points | What earns them |
 |---|---|---|
 | Function | 30 | Leading brand and marketing |
-| Seniority | 20 | Head, manager, director |
+| Seniority | 20 | Manager and coordinator first; head and director when they show up |
 | Location | 20 | Remote anywhere; hybrid in Belo Horizonte; relocation only to São Paulo |
 | Requirements | 15 | The job's core requirements compared with my real track record |
 | Sector and size | 10 | B2B tech and HR tech score higher |
@@ -17,7 +17,7 @@ Junior, mid-level and analyst roles; execution roles without team leadership; on
 
 ## Central-gap rule
 
-Some jobs are built around one thing: hands-on SEO/AEO, high-volume paid media, years of hands-on product marketing, leading a sales team. If I can't prove that thing with delivered work (managing someone who does it doesn't count), the job only stays when the rest of it fits at least 80%. Below that, it goes to "Discarded" with the gap and the estimated fit written down. I can always bring it back.
+Some jobs are built around one thing: hands-on SEO/AEO, high-volume paid media, years of hands-on product marketing, leading a sales team. If I can't prove that thing with delivered work (managing someone who does it doesn't count), the job is never discarded automatically. It stays in the queue with the gap, the risk and the estimated fit of the rest. I decide.
 
 ## Salary
 
