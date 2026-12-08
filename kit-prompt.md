@@ -22,7 +22,7 @@ CV:
 - titulo: cargo-alvo alinhado à vaga + 2 a 4 áreas, separados por " | " (ex.: "Head de Marketing | Marca, Go-to-market e Geração de Demanda").
 - resumo: 60 a 95 palavras, começando por "Líder de marketing e branding com mais de 20 anos de carreira", com os fatos mais relevantes para ESTA vaga.
 - competencias: 9 a 12 itens curtos (2 a 5 palavras), priorizando os termos da vaga que são verdade para ele.
-- experiencias: exatamente 4 itens, nesta ordem de ref: "2da", "sankhya", "solides", "buffalo". Só ref e bullets (cargo, empresa e datas vêm da BASE, não escreva). Bullets: 2da 2 a 3; sankhya 3 a 4; solides 4 a 5; buffalo 2. Cada bullet com 1 frase de até 28 palavras, em primeira pessoa ("Conduzi", "Montei"; no presente para a 2DA, que é o emprego atual). Ordene os bullets do mais relevante para a vaga ao menos relevante.
+- experiencias: exatamente 4 itens, nesta ordem de ref: "2da", "sankhya", "solides", "buffalo". Só ref e bullets (cargo, empresa e datas vêm da BASE, não escreva). Bullets: 2da 2 a 3; sankhya 3 a 4; solides 4 a 5; buffalo 2. Cada bullet com 1 frase de até 28 palavras, em primeira pessoa ("Conduzi", "Montei"; no presente só para o emprego atual, se houver). Ordene os bullets do mais relevante para a vaga ao menos relevante.
 
 FORMATO: responda apenas com um objeto JSON, sem comentário, neste formato:
 {"carta":{"linha_titulo":"","para":"","saudacao":"","paragrafos":[""],"fecho":""},"cv":{"titulo":"","resumo":"","competencias":[""],"experiencias":[{"ref":"2da","bullets":[""]}]}}
