@@ -8,4 +8,14 @@
 6. Escreva no tom de voz dela e no idioma da vaga. Sem clichê corporativo.
 7. Perguntas de formulário e roteiros de vídeo seguem a mesma base de fatos.
 
+## Antes de entregar, confira
+- Telefone e e-mail no CV.
+- Idioma igual ao da vaga.
+- A carreira inteira aparece; nada de cortar os anos antigos.
+- A carta cita a vaga e não repete a mesma empresa à toa.
+- Situação atual correta (empregado ou disponível).
+- Tudo aguenta uma pergunta numa entrevista.
+
+Candidatura por e-mail: deixar como rascunho, com o CV anexado, para a pessoa enviar.
+
 Entregue para revisão. Quem envia é a pessoa.
