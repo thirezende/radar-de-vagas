@@ -1,15 +1,21 @@
 # Radar de vagas
 
 ## Fontes, da mais barata para a mais cara
-1. E-mails de alerta (LinkedIn, Indeed, Gupy, Sólides e outros), só os não lidos desde a última rodada.
-2. Conectores ou buscas oficiais de vagas disponíveis, sempre com filtro de local.
-3. Busca na web: poucas fontes por rodada, em rodízio.
-4. Vagas internacionais: só entram se aceitam o país da pessoa. Fuso exigido vira alerta.
+1. **Alertas por e-mail** (ver `primeiros-passos.md`), só os não lidos desde a última rodada.
+2. **Conectores de vagas** disponíveis, sempre com filtro de local.
+3. **Web, em rodízio:** poucas fontes por rodada, registrando quais foram usadas.
+   - Portais e sistemas de vagas: Gupy, Greenhouse, Lever, Ashby, Workable, Indeed, Catho, Vagas.com, Remotar.
+   - Consultorias com vaga pública: Michael Page, Page Personnel, Robert Half, Hays, Randstad, Adecco, ManpowerGroup, Gi Group, Talenses, Luandre, Cia de Talentos, RHF Talentos, Exec. Olhar o que não aparece no LinkedIn.
+4. **Remoto internacional:** We Work Remotely, Remotive, RemoteOK, Himalayas, Working Nomads, Wellfound. Só entra se aceitar o país da pessoa. Fuso exigido vira alerta.
+5. **Páginas de carreira de empresas:** as hospedadas em Gupy, Lever, Greenhouse, Workable, Teamtailor e Factorial.
 
-Também verifique no e-mail confirmações de candidatura, convites para entrevista e recusas, e atualize o status.
+Ajuste a lista à área da pessoa. Não entre em páginas que exigem login nem automatize o LinkedIn.
+
+## Trilhas
+Separe os alvos em trilha principal e trilhas extras, cada uma com seus termos de busca.
 
 ## Sem repetição
-Mantenha um índice curto com a chave `empresa|cargo|cidade`, a data da primeira visão, o status e a trilha. Compare antes de ler qualquer descrição, inclusive com as descartadas. Use a data da última rodada, nunca uma janela fixa de dias.
+Mantenha um índice curto com a chave `empresa|cargo|cidade`, a data da primeira visão, o status e a trilha. Compare antes de ler qualquer descrição, inclusive com as descartadas. Use a data da última rodada, nunca uma janela fixa de dias. Vaga antiga ou encerrada que for republicada volta como nova.
 
 ## Faixas
 - **Nova:** vista pela primeira vez, publicada há até 21 dias.
@@ -18,7 +24,7 @@ Mantenha um índice curto com a chave `empresa|cargo|cidade`, a data da primeira
 - **Candidatei, entrevista, descartada, encerrada:** só o status.
 
 ## Filtro antes da leitura
-Elimine por título, nível e local o que o perfil exclui. Depois leia a descrição completa apenas das melhores (cerca de 5). Vaga não lida tem nota máxima de 70 e o aviso "descrição não lida".
+Elimine por título, nível e local o que o perfil exclui. Depois leia a descrição completa apenas das melhores (cerca de 5). Se um link não abrir, procure a mesma vaga em outra fonte. Vaga não lida tem nota máxima de 70 e o aviso "descrição não lida".
 
 ## Nota de 0 a 100
 | Critério | Pontos |
@@ -30,11 +36,16 @@ Elimine por título, nível e local o que o perfil exclui. Depois leia a descri�
 | Setor | 10 |
 | Frescor | 5 |
 
-A nota ordena a fila, não decide. Salário nunca elimina. O que o anúncio deixa em aberto (salário, regime, elegibilidade, idioma, fuso) entra como "A confirmar". Se houver prazo de inscrição, registre.
+Cada vaga traz uma linha "por que combina" e outra "atenção". A nota ordena a fila, não decide, e não é chance de contratação.
+
+- **Lacuna central:** nunca descarta. Mostre a lacuna, o risco e a aderência do restante.
+- **Salário:** abaixo da referência gera alerta, nunca elimina.
+- **A confirmar:** salário, regime, elegibilidade, idioma e fuso que o anúncio deixar em aberto.
+- **Prazo:** se houver data de inscrição, registre.
 
 ## Aprender com os descartes
 Ao descartar, a pessoa escolhe um motivo. Motivos repetidos viram ajuste de filtro, proposto a ela antes de aplicar.
 
 ## Rodada leve e rodada semanal
 - **Leve:** trilha principal, fontes baratas.
-- **Semanal:** trilhas extras, páginas de carreira de empresas, mais fontes internacionais e dois indicadores: quantas vagas abertas existem por cargo (o mercado está contratando?) e quantas candidaturas tiveram resposta por trilha. Com menos de 30 candidaturas numa trilha, avise que é pouco para concluir.
+- **Semanal:** trilhas extras, páginas de carreira, mais fontes internacionais e dois indicadores: quantas vagas abertas existem por cargo e quantas candidaturas tiveram resposta por trilha. Com menos de 30 candidaturas numa trilha, avise que é pouco para concluir.
